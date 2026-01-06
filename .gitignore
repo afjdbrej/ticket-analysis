@@ -1,0 +1,43 @@
+﻿# Чувствительные данные
+.env
+*.env
+.env.local
+.env.*.local
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.ipynb
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.log
+*.tmp
+temp/
+tmp/
+
+# Данные (если есть)
+*.csv
+*.xlsx
+*.pkl
+*.pickle
+data/
